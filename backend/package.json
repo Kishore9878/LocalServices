@@ -1,0 +1,15 @@
+{
+  "name": "localai-connect-backend",
+  "version": "1.0.0",
+  "description": "LocalAI Connect — AI-powered Local Services Marketplace Backend",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev":   "node --watch server.js",
+    "start": "node server.js",
+    "lint":  "eslint ."
+  },
+  "keywords": ["marketplace", "local-services", "ai", "mern"],
+  "author": "LocalAI Connect",
+  "license": "MIT"
+}
